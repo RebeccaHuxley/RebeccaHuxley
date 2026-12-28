@@ -1,13 +1,24 @@
-# Unique Commit for RebeccaHuxley
+<!-- profile:generated -->
+# Hi, I'm RebeccaHuxley
 
-Random data: tttttttttt
-Date: 2026-08-11
+Backend developer working mostly in JavaScript.
 
-<!-- docs:faq:4b37c866 -->
-## FAQ
+### Projects
 
-Most setup problems come from a missing runtime or an outdated dependency cache.
+| Repository | Description | Language |
+|---|---|---|
+| [nextjs-clean-notes](https://github.com/RebeccaHuxley/nextjs-clean-notes) | nextjs project | JavaScript |
 
-- Requests time out: check the upstream address and credentials.
-- Results differ from CI: align the toolchain versions.
-<!-- /docs:faq:4b37c866 -->
+### Tech Stack
+
+<img src="https://skillicons.dev/icons?i=javascript" />
+
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white) 
+
+<img src="https://github-profile-trophy.vercel.app/?username=RebeccaHuxley&theme=dracula&no-frame=true&row=1&column=4" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=RebeccaHuxley&theme=dracula&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=RebeccaHuxley&theme=dracula&hide_border=true" height="150" />
+
+![Profile views](https://komarev.com/ghpvc/?username=RebeccaHuxley&color=3178C6)
